@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <title>Mi Página Personal</title>
+  <style>
+    .contenedor {
+  display: flex;
+  gap: 30px;        
+  max-width: 1000px;
+  margin: auto;
+}
+
+.contenido {
+  flex: 3;          /* para el video */
+}
+
+aside {
+  flex: 1;          
+  background: #2a2a2a;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid #f8eb9d;  
+  color: #f5f5f5;
+}
+
+      section, article, aside {
+  background-color: rgb(38, 38, 38);
+  margin-bottom: 30px; 
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+            aside{
+                background-color: rgb(82, 82, 82);
+                border: 4px solid rgb#fff5bd;
+            }
+.video-container {
+  max-width: 600px;       
+  margin: 20px auto;     
+  text-align: center;     
+}
+
+.video-container iframe {
+  width: 100%;            
+  height: 315px;          
+  border-radius: 10px;    
+  border: 6px solid #f8eb9d; /* solid, dotted, otros*/
+}
+
+.video-desc {
+  margin-top: 10px;      
+  font-size: 0.9em;       
+  color: #ccc;            
+}
+
+    /* para poner la fuente descargada */
+    @font-face {
+      font-family: 'bootle';
+      src: url('fuentes/bootle.ttf') format('truetype');
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #353535;
+      color: #f5f5f5;
+      line-height: 1.6; 
+    }
+
+    /* para poner una capita de transparencia al header */
+    header {
+      position: relative;
+      background: url('https://i.pinimg.com/1200x/d8/8e/71/d88e71e036784a829fc428723ed60718.jpg') no-repeat center center;
+      background-size: cover;
+      padding: 120px 20px;
+      text-align: center;
+      color: #fff;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.4); /* transparencia de la imagen, el color y porcentaje*/
+      z-index: 1;
+    }
+
+    header h1, header p {
+      position: relative;
+      z-index: 2; /* texto encima de la cpa */
+    }
+
+    header h1 {
+      font-family: 'bootle', sans-serif;
+      font-size: 5em;
+      color: #fff2c0;
+    }
+
+    h1, h2 {
+      text-transform: uppercase;
+      color: #ffeb9a;
+    }
+
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 20px;
+    }
+
+    table, th, td {
+      border: 1px solid #fff;
+      padding: 10px;
+      text-align: center;
+    }
+
+    a {
+      color: #fff2bd;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #000000;
+      padding: 10px;
+      text-align: center;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Miryam Munoz</h1>
+    <p><em>Carrera en formación | Amante del dulce y del otoño | No sé </em></p>
+  </header>
+
+  <section>
+    <h2>Sobre mí</h2>
+    <p><strong>Hola,</strong> mi nombre es Miryam. Soy estudiante de <em>Entornos Virtuales</em> Me encantan los <u>idiomas</u>, el <b>dibujo</b> y en mi <mark>tiempo libre</mark> disfruto ver series, 
+    dibujar y practicar con la guitarra y el violoncello.</p>
+    <br>
+    <img src="https://i.pinimg.com/736x/36/0c/a1/360ca1963821914eb196bc9daa8a65ad.jpg" alt="HTML5 logo" width="400">
+  </section>
+
+  <section>
+    <h2>Mis gustos</h2>
+    <p>Algunas de mis películas/series favoritas:</p>
+    <ul>
+      <li>Desaparecer por completo</li>
+      <li>As above so below</li>
+      <li>Weak Hero Class</li>
+    </ul>
+
+    <p>Top 5 bandas favoritas:</p>
+    <ol>
+      <li>Skid Row</li>
+      <li>Children Of Bodom</li>
+      <li>The Beatles</li>
+      <li>Scorpions</li>
+       <li>Enforced</li>
+    </ol>
+
+    <dl>
+      <dt>Blues</dt>
+      
+      <dt>Rock</dt>
+
+       <dt>Clásica</dt>
+
+        <dt>Metal</dt>
+      
+    </dl>
+  </section>
+
+  <section>
+    <h2>Tabla de contacto</h2>
+    <table>
+      <tr>
+        <th>Dato</th>
+        <th>Información</th>
+      </tr>
+      <tr>
+        <td>Correo</td>
+        <td>miryammunoz26@gmail.com</td>
+      </tr>
+      <tr>
+        <td>Ciudad</td>
+        <td>León</td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="contenedor"> <!--Despues de dar compartir video-->
+  <div class="contenido">
+    <h2>Mi música favorita</h2>
+    <div class="video-container">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/e5FZCxibsXo?si=qnduXsUQy3LhZoQB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <p class="video-desc">Una de mis canciones favoritas</p>
+    </div>
+  </div>
+ 
+  <aside>
+    <h2>Más sobre mí</h2>
+    <p>Más de mis <a href="hobbies.html">hobbies</a>, da clic aquí.</p>
+    <p>De mis páginas favoritas: <a href="https://www.toutiao.com/?wid=1758519502304" target="_blank">今日头条</a> para aprender.</p>
+  </aside>
+ 
+</section>
+  <footer>
+    <p>&copy; 2025 Miryam Munoz - Página personal</p>
+    <nav>
+    <hr>
+    <a href="https://www.facebook.com/" target="_blank">
+        <i class="fab fa-facebook"></i>
+    </a>
+    <a href="https://www.instagram.com/" target="_blank">
+        <i id="IG" class="fab fa-instagram"></i>
+    </a>
+   
+</nav>
+  </footer>
+</body>
+</html>
